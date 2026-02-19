@@ -1,2 +1,2 @@
-# latihan-merge-conflict-301220070
-latihan penyelesaian merge conflict
+## Catatan dari Branch A
+Ini perubahan dari branch-a.
